@@ -18,9 +18,10 @@ fits the classic UI.
   Kanagawa, OneDark and Tokyo Night sets, the same as in XP Rail and Cooldown Skin.
   Interrupted casts always turn red and casts you can't interrupt turn grey, in
   every set.
-- **Bar textures:** Flat, the game's own two, and five made for this addon
-  (Smooth, Gloss, Rounded, Stripes, Matte). Textures other addons share through
-  LibSharedMedia show up too.
+- **Bar textures:** Flat, the game's own two, and thirteen made for this addon:
+  Smooth, Gloss, Rounded, Stripes, Matte, three more flat ones (Flat Edge,
+  Flat Soft, Flat Inset) and five fancy ones (Glass, Arcane, Chevron, Ember,
+  Neon). Textures other addons share through LibSharedMedia show up too.
 - **Fonts:** Arial Narrow (fits long spell names), Friz Quadrata, Morpheus, Skurri,
   plus any LibSharedMedia fonts; with a shadow, an outline or a thick outline.
 - **Cast time** outside the bar, inside it, or off. The spell name can be hidden too.

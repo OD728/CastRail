@@ -28,7 +28,7 @@ local L = {
     castBar = "Cast bar", rested = "Rested",
     texFlat = "Flat", texBlizz = "Game", texRaid = "Raid", texSmooth = "Smooth", texGloss = "Gloss",
     texRounded = "Rounded", texStripes = "Stripes", texMatte = "Matte",
-    texFlatEdge = "Flat Edge", texFlatSoft = "Flat Soft", texFlatTwoTone = "Flat Two-Tone", texFlatInset = "Flat Inset",
+    texFlatEdge = "Flat Edge", texFlatSoft = "Flat Soft", texFlatInset = "Flat Inset",
     texGlass = "Glass", texArcane = "Arcane", texChevron = "Chevron", texEmber = "Ember", texNeon = "Neon",
     preview = "Shadow Bolt",
     shadowShow = "Soft shadow around the bar", sparkShow = "Spark at the fill's end",
@@ -50,7 +50,7 @@ if GetLocale() == "deDE" then
     L.famClassic, L.famQuality, L.castBar, L.rested = "Klassisch", "Qualität", "Zauberleiste", "Erholt"
     L.texFlat, L.texBlizz, L.texRaid, L.texSmooth = "Flach", "Spiel", "Schlachtzug", "Weich"
     L.texGloss, L.texRounded, L.texStripes, L.texMatte = "Glanz", "Rund", "Streifen", "Matt"
-    L.texFlatEdge, L.texFlatSoft, L.texFlatTwoTone, L.texFlatInset = "Flach Kante", "Flach Weich", "Flach Zweiton", "Flach Vertieft"
+    L.texFlatEdge, L.texFlatSoft, L.texFlatInset = "Flach Kante", "Flach Weich", "Flach Vertieft"
     L.texGlass, L.texArcane, L.texChevron, L.texEmber, L.texNeon = "Glas", "Arkan", "Winkel", "Glut", "Neon"
     L.preview = "Schattenblitz"
     L.secFont, L.font, L.outline = "Schrift", "Schrift", "Rand"
@@ -104,7 +104,6 @@ local TEXTURES = {
     { key = "Matte",   path = MEDIA .. "Matte",   name = L.texMatte },
     { key = "FlatEdge",    path = MEDIA .. "FlatEdge",    name = L.texFlatEdge },
     { key = "FlatSoft",    path = MEDIA .. "FlatSoft",    name = L.texFlatSoft },
-    { key = "FlatTwoTone", path = MEDIA .. "FlatTwoTone", name = L.texFlatTwoTone },
     { key = "FlatInset",   path = MEDIA .. "FlatInset",   name = L.texFlatInset },
     { key = "Glass",       path = MEDIA .. "Glass",       name = L.texGlass },
     { key = "Arcane",      path = MEDIA .. "Arcane",      name = L.texArcane },
