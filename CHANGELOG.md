@@ -1,6 +1,6 @@
 # Cast Rail changelog
 
-## Unreleased
+## 1.0.2
 
 - Eight new bar textures: Flat Edge, Flat Soft and Flat Inset, plus the fancier Glass, Arcane, Chevron, Ember and Neon.
 
